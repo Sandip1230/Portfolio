@@ -2,18 +2,12 @@ const express = require('express');
 const router = express.Router();
 const nodemailer = require('nodemailer');
 const Contact = require('../models/Contact');
+const checkAdmin = require('../middleware/checkAdmin');
 
 const transporter = nodemailer.createTransport({
   service: 'gmail',
   auth: { user: process.env.EMAIL_USER, pass: process.env.EMAIL_PASS },
 });
-
-function checkAdmin(req, res, next) {
-  if (req.headers['x-admin-key'] !== process.env.ADMIN_KEY) {
-    return res.status(401).json({ error: 'Unauthorized' });
-  }
-  next();
-}
 
 router.post('/', async (req, res) => {
   try {
@@ -31,18 +25,35 @@ router.post('/', async (req, res) => {
 });
 
 router.get('/', checkAdmin, async (req, res) => {
-  const messages = await Contact.find().sort({ createdAt: -1 });
-  res.json(messages);
+  try {
+    const messages = await Contact.find().sort({ createdAt: -1 });
+    res.json(messages);
+  } catch (err) {
+    console.error('Could not load contact messages:', err.message);
+    res.status(500).json({ error: 'Could not load messages' });
+  }
 });
 
 router.patch('/:id/read', checkAdmin, async (req, res) => {
-  await Contact.findByIdAndUpdate(req.params.id, { read: true });
-  res.json({ ok: true });
+  try {
+    const message = await Contact.findByIdAndUpdate(req.params.id, { read: true });
+    if (!message) return res.status(404).json({ error: 'Message not found' });
+    res.json({ ok: true });
+  } catch (err) {
+    console.error('Could not mark contact message read:', err.message);
+    res.status(500).json({ error: 'Could not update message' });
+  }
 });
 
 router.delete('/:id', checkAdmin, async (req, res) => {
-  await Contact.findByIdAndDelete(req.params.id);
-  res.json({ ok: true });
+  try {
+    const message = await Contact.findByIdAndDelete(req.params.id);
+    if (!message) return res.status(404).json({ error: 'Message not found' });
+    res.json({ ok: true });
+  } catch (err) {
+    console.error('Could not delete contact message:', err.message);
+    res.status(500).json({ error: 'Could not delete message' });
+  }
 });
 
 module.exports = router;

@@ -1,0 +1,250 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - generic [ref=e4]: Sandip.
+    - generic [ref=e7]: 100%
+  - banner:
+    - link "Sandip." [ref=e8] [cursor=pointer]:
+      - /url: "#hero"
+    - navigation "Primary" [ref=e9]:
+      - list [ref=e11]:
+        - listitem [ref=e12]:
+          - link "Home" [ref=e13] [cursor=pointer]:
+            - /url: "#hero"
+        - listitem [ref=e14]:
+          - link "About" [ref=e15] [cursor=pointer]:
+            - /url: "#about"
+        - listitem [ref=e16]:
+          - link "Skills" [ref=e17] [cursor=pointer]:
+            - /url: "#skills"
+        - listitem [ref=e18]:
+          - link "Work" [ref=e19] [cursor=pointer]:
+            - /url: "#work"
+        - listitem [ref=e20]:
+          - link "Achievements" [ref=e21] [cursor=pointer]:
+            - /url: "#achievements"
+        - listitem [ref=e22]:
+          - link "Experience" [ref=e23] [cursor=pointer]:
+            - /url: "#experience"
+    - generic [ref=e24]:
+      - button "Toggle theme" [ref=e25]: ☀️
+      - link "Let's Talk" [ref=e27] [cursor=pointer]:
+        - /url: "#contact"
+  - generic [ref=e28]:
+    - generic [ref=e31]:
+      - generic:
+        - generic: FULL-STACK
+        - generic: DEVELOPER
+      - img "Sandip Maitra" [ref=e33]
+    - generic [ref=e34]:
+      - generic [ref=e35]: Hello
+      - generic [ref=e36]:
+        - heading "I'm Sandip Maitra" [level=2] [ref=e37]
+        - link "⬇ Download CV" [ref=e38] [cursor=pointer]:
+          - /url: /Sandip_Maitra_CV.pdf
+      - paragraph [ref=e39]: B.Tech CSE student at JIS College of Engineering — I build collaborative apps, browser games, and satellite-data platforms with the MERN stack.
+      - generic [ref=e40]:
+        - link "Gh" [ref=e41] [cursor=pointer]:
+          - /url: https://github.com/Sandip1230
+        - link "in" [ref=e42] [cursor=pointer]:
+          - /url: https://www.linkedin.com/in/sandip-maitra-20016137a/
+        - link "✉" [ref=e43] [cursor=pointer]:
+          - /url: mailto:maitrasandip99@gmail.com
+      - generic [ref=e44]:
+        - link "Hire Me" [ref=e46] [cursor=pointer]:
+          - /url: "#contact"
+        - link "See Work" [ref=e48] [cursor=pointer]:
+          - /url: "#work"
+      - generic [ref=e49]:
+        - generic [ref=e50]:
+          - generic [ref=e51]: 0+
+          - generic [ref=e52]: Projects Built
+        - generic [ref=e53]:
+          - generic [ref=e54]: "0"
+          - generic [ref=e55]: Hackathons
+        - generic [ref=e56]:
+          - generic [ref=e57]: AIR 38
+          - generic [ref=e58]: National Rank
+        - generic [ref=e59]:
+          - generic [ref=e60]: "0"
+          - generic [ref=e61]: Certification
+  - generic [ref=e63]:
+    - generic [ref=e64]: React
+    - generic [ref=e65]: Node.js
+    - generic [ref=e66]: Express.js
+    - generic [ref=e67]: MongoDB
+    - generic [ref=e68]: Socket.io
+    - generic [ref=e69]: Yjs
+    - generic [ref=e70]: JavaScript
+    - generic [ref=e71]: Vite
+    - generic [ref=e72]: MySQL
+    - generic [ref=e73]: Git
+    - generic [ref=e74]: Arduino
+    - generic [ref=e75]: REST APIs
+    - generic [ref=e76]: React
+    - generic [ref=e77]: Node.js
+    - generic [ref=e78]: Express.js
+    - generic [ref=e79]: MongoDB
+    - generic [ref=e80]: Socket.io
+    - generic [ref=e81]: Yjs
+    - generic [ref=e82]: JavaScript
+    - generic [ref=e83]: Vite
+    - generic [ref=e84]: MySQL
+    - generic [ref=e85]: Git
+    - generic [ref=e86]: Arduino
+    - generic [ref=e87]: REST APIs
+  - generic [ref=e88]:
+    - generic [ref=e89]:
+      - generic [ref=e90]: "01"
+      - generic [ref=e91]: About
+    - paragraph [ref=e92]: I'm a Computer Science and Engineering student who likes shipping things that feel alive — real-time collaboration, animated game combat systems, AI-fused data platforms. Comfortable across the stack, from Socket.io state sync to Arduino wiring.
+    - paragraph [ref=e93]: Based in Kolkata, India. Currently interning as an Engineering Intern at Axlero Solutions.
+    - generic [ref=e94]:
+      - generic [ref=e95]: Programming
+      - generic [ref=e96]: Gaming
+      - generic [ref=e97]: Web Development
+      - generic [ref=e98]: Technology
+  - generic [ref=e99]:
+    - generic [ref=e100]:
+      - generic [ref=e101]: "02"
+      - generic [ref=e102]: Skills
+    - heading "What I work with" [level=2] [ref=e103]
+    - generic [ref=e104]:
+      - button "All" [ref=e105]
+      - button "Job-related" [ref=e106]
+      - button "Digital" [ref=e107]
+      - button "Embedded / Other" [ref=e108]
+    - generic [ref=e109]:
+      - generic [ref=e110]: Job-related
+      - generic [ref=e111]:
+        - generic [ref=e112]: React
+        - generic [ref=e116]: Node.js
+        - generic [ref=e120]: Express.js
+        - generic [ref=e124]: HTML
+        - generic [ref=e128]: CSS
+        - generic [ref=e132]: JavaScript
+        - generic [ref=e136]: Vite
+        - generic [ref=e140]: MongoDB
+        - generic [ref=e144]: MySQL
+        - generic [ref=e148]: Socket.io
+        - generic [ref=e152]: Yjs
+        - generic [ref=e157]: REST APIs
+    - generic [ref=e162]:
+      - generic [ref=e163]: Digital
+      - generic [ref=e164]:
+        - generic [ref=e165]: Git
+        - generic [ref=e169]: GitHub
+        - generic [ref=e173]: VS Code
+        - generic [ref=e177]: MongoDB Compass
+        - generic [ref=e181]: MySQL Workbench
+    - generic [ref=e185]:
+      - generic [ref=e186]: Embedded / Other
+      - generic [ref=e187]:
+        - generic [ref=e188]: Arduino UNO
+        - generic [ref=e192]: Microcontrollers
+        - generic [ref=e197]: L293D Motor Driver
+        - generic [ref=e201]: Bluetooth Modules
+        - generic [ref=e205]: Sensors
+        - generic [ref=e210]: Servo Motors
+        - generic [ref=e215]: VHDL
+  - generic [ref=e220]:
+    - generic [ref=e221]:
+      - generic [ref=e222]: "03"
+      - generic [ref=e223]: Work
+    - heading "Selected projects" [level=2] [ref=e224]
+    - generic [ref=e225]:
+      - button "S SyncSpace Real-time collaborative code editor + whiteboard workspace. ReactSocket.ioYjs" [ref=e226] [cursor=pointer]:
+        - generic [ref=e227]: S
+        - heading "SyncSpace" [level=3] [ref=e228]
+        - paragraph [ref=e229]: Real-time collaborative code editor + whiteboard workspace.
+        - generic [ref=e230]: ReactSocket.ioYjs
+      - button "R Rampage United Multiplayer typing-speed fighting game with combat mechanics. ReactViteWeb Audio API" [ref=e231] [cursor=pointer]:
+        - generic [ref=e232]: R
+        - heading "Rampage United" [level=3] [ref=e233]
+        - paragraph [ref=e234]: Multiplayer typing-speed fighting game with combat mechanics.
+        - generic [ref=e235]: ReactViteWeb Audio API
+      - button "V VayuSetu AI-powered satellite-based air quality intelligence platform. ReactFlaskMachine Learning" [ref=e236] [cursor=pointer]:
+        - generic [ref=e237]: V
+        - heading "VayuSetu" [level=3] [ref=e238]
+        - paragraph [ref=e239]: AI-powered satellite-based air quality intelligence platform.
+        - generic [ref=e240]: ReactFlaskMachine Learning
+      - button "M Matrixon Web app with an interactive terminal interface and local WebGPU model execution. Node.jsExpressWebGPU" [ref=e241] [cursor=pointer]:
+        - generic [ref=e242]: M
+        - heading "Matrixon" [level=3] [ref=e243]
+        - paragraph [ref=e244]: Web app with an interactive terminal interface and local WebGPU model execution.
+        - generic [ref=e245]: Node.jsExpressWebGPU
+      - button "F Forma AI Full-stack internship project with a modular codebase. ReactNode.jsExpress" [ref=e246] [cursor=pointer]:
+        - generic [ref=e247]: F
+        - heading "Forma AI" [level=3] [ref=e248]
+        - paragraph [ref=e249]: Full-stack internship project with a modular codebase.
+        - generic [ref=e250]: ReactNode.jsExpress
+      - button "S Shape-Shifting Smart Car Prototype Bluetooth-controlled robotic vehicle prototype. ArduinoL293DBluetooth" [ref=e251] [cursor=pointer]:
+        - generic [ref=e252]: S
+        - heading "Shape-Shifting Smart Car Prototype" [level=3] [ref=e253]
+        - paragraph [ref=e254]: Bluetooth-controlled robotic vehicle prototype.
+        - generic [ref=e255]: ArduinoL293DBluetooth
+  - generic [ref=e256]:
+    - generic [ref=e257]:
+      - generic [ref=e258]: "04"
+      - generic [ref=e259]: Achievements
+    - heading "Recognitions & milestones" [level=2] [ref=e260]
+    - generic [ref=e261]:
+      - generic [ref=e262]:
+        - generic [ref=e263]: 🏆
+        - generic [ref=e264]: March 2026
+        - heading "Quantumard National Hackathon" [level=3] [ref=e265]
+        - paragraph [ref=e266]: Team Lead (PENTABOTs) — AIR Rank 38, Phase 2 Build Round.
+      - generic [ref=e267]:
+        - generic [ref=e268]: 🛰️
+        - generic [ref=e269]: July 2026
+        - heading "Bharatiya Antariksh Hackathon" [level=3] [ref=e270]
+        - paragraph [ref=e271]: Participant — built VayuSetu, an AI-powered satellite-based air quality intelligence platform.
+      - generic [ref=e272]:
+        - generic [ref=e273]: 📜
+        - generic [ref=e274]: April 2026
+        - heading "NPTEL Certification — Programming in Java" [level=3] [ref=e275]
+        - paragraph [ref=e276]: Completed certification in Java programming fundamentals.
+      - generic [ref=e277]:
+        - generic [ref=e278]: 💼
+        - generic [ref=e279]: Aug 2026 — Present
+        - heading "Engineering Intern, Axlero Solutions" [level=3] [ref=e280]
+        - paragraph [ref=e281]: Presentation scripts, review documentation, and milestone coordination.
+  - generic [ref=e282]:
+    - generic [ref=e283]:
+      - generic [ref=e284]: "05"
+      - generic [ref=e285]: Experience & Education
+    - heading "Where I've been" [level=2] [ref=e286]
+    - generic [ref=e287]:
+      - generic [ref=e288]:
+        - generic [ref=e289]: Aug 2026 — Present
+        - heading "Engineering Intern, Axlero Solutions" [level=3] [ref=e290]
+        - paragraph [ref=e291]: Prepared project presentation scripts and authored mid-month review documentation. Coordinated and scheduled final project review milestones and generated internal corporate notices.
+      - generic [ref=e292]:
+        - generic [ref=e293]: Sep 2026 — Present
+        - heading "B.Tech in Computer Science and Engineering" [level=3] [ref=e294]
+        - paragraph [ref=e295]: JIS College of Engineering, Kolkata.
+  - generic [ref=e296]:
+    - generic [ref=e297]:
+      - generic [ref=e298]: "06"
+      - generic [ref=e299]: Contact
+    - heading "Let's build something" [level=2] [ref=e300]
+    - generic [ref=e301]:
+      - generic [ref=e302]:
+        - paragraph [ref=e303]: Open to internships, collabs, and interesting problems.
+        - link "✉ maitrasandip99@gmail.com" [ref=e304] [cursor=pointer]:
+          - /url: mailto:maitrasandip99@gmail.com
+          - generic [ref=e305]: ✉
+          - text: maitrasandip99@gmail.com
+        - link "Gh github.com/Sandip1230" [ref=e306] [cursor=pointer]:
+          - /url: https://github.com/Sandip1230
+          - generic [ref=e307]: Gh
+          - text: github.com/Sandip1230
+        - link "in LinkedIn" [ref=e308] [cursor=pointer]:
+          - /url: https://www.linkedin.com/in/sandip-maitra-20016137a/
+          - generic [ref=e309]: in
+          - text: LinkedIn
+      - generic [ref=e311]:
+        - textbox "Your name" [ref=e313]
+        - textbox "Your email" [ref=e315]
+        - textbox "Message" [ref=e317]
+        - button "Send message" [ref=e319]
+  - contentinfo [ref=e320]: © 2026 Sandip Maitra — built with the MERN stack.

@@ -1,0 +1,134 @@
+- generic [active] [ref=f9e1]:
+  - banner [ref=f9e2]:
+    - img "Impeccable" [ref=f9e4]
+  - main [ref=f9e19]:
+    - generic [ref=f9e20]:
+      - heading "Choose the admin dashboard layout" [level=1] [ref=f9e29]
+      - paragraph [ref=f9e30]: The roll assigned Inbox First, Signals in View. Choose this layout or one of the alternatives.
+      - generic [ref=f9e31]:
+        - generic [ref=f9e32]:
+          - article [ref=f9e33]:
+            - generic [ref=f9e34]:
+              - generic [ref=f9e35]:
+                - generic [ref=f9e36]: THE ROLL
+                - generic [ref=f9e37]:
+                  - generic [ref=f9e38]: sketching…
+                  - paragraph [ref=f9e41]: sketch
+                  - generic [ref=f9e42]:
+                    - button "Expand the image" [ref=f9e43] [cursor=pointer]
+                    - button "Flip the card" [ref=f9e46] [cursor=pointer]:
+                      - generic [ref=f9e50]: Details
+                - generic [ref=f9e51]:
+                  - heading "Inbox First, Signals in View" [level=2] [ref=f9e52]
+                  - paragraph [ref=f9e53]: Keep unread messages ready to act on while visitor trends stay visible at a glance.
+                  - generic [ref=f9e54]:
+                    - generic [ref=f9e55]:
+                      - generic "#151a22" [ref=f9e56]
+                      - generic "#f0f3ed" [ref=f9e57]
+                      - generic "#b8ec52" [ref=f9e58]
+                      - generic "#66717d" [ref=f9e59]
+                    - generic [ref=f9e60]: release-note index labels
+                    - generic [ref=f9e61]: compact grotesk type
+                    - generic [ref=f9e62]: crisp record rows
+                  - paragraph [ref=f9e63]:
+                    - generic [ref=f9e64]: Risk
+                    - text: The side panel may feel cramped on smaller screens; it must move below the inbox without shrinking controls.
+                  - button "Build this" [ref=f9e65] [cursor=pointer]
+              - generic:
+                - generic:
+                  - paragraph: The full read · Inbox First, Signals in View
+                  - button "Flip the card":
+                    - generic: Front
+                - generic:
+                  - paragraph:
+                    - generic: First viewport
+                    - text: A standard admin header and filters lead to the message queue as the main column; a slim right panel carries 7-day page-view trend and top sections, explicitly labeled as page views rather than unique people.
+                  - paragraph:
+                    - generic: Risk
+                    - text: The side panel may feel cramped on smaller screens; it must move below the inbox without shrinking controls.
+                  - button "Build this"
+          - article [ref=f9e66]:
+            - generic [ref=f9e67]:
+              - generic [ref=f9e68]:
+                - generic [ref=f9e69]:
+                  - generic [ref=f9e70]: sketching…
+                  - paragraph [ref=f9e73]: sketch
+                  - generic [ref=f9e74]:
+                    - button "Expand the image" [ref=f9e75] [cursor=pointer]
+                    - button "Flip the card" [ref=f9e78] [cursor=pointer]:
+                      - generic [ref=f9e82]: Details
+                - generic [ref=f9e83]:
+                  - heading "Insights First, Inbox Below" [level=2] [ref=f9e84]
+                  - paragraph [ref=f9e85]: Lead with portfolio engagement, then move into the message work area.
+                  - generic [ref=f9e86]:
+                    - generic [ref=f9e87]:
+                      - generic "#151a22" [ref=f9e88]
+                      - generic "#f0f3ed" [ref=f9e89]
+                      - generic "#b8ec52" [ref=f9e90]
+                      - generic "#66717d" [ref=f9e91]
+                    - generic [ref=f9e92]: release-note index labels
+                    - generic [ref=f9e93]: compact grotesk type
+                    - generic [ref=f9e94]: crisp record rows
+                  - paragraph [ref=f9e95]:
+                    - generic [ref=f9e96]: Risk
+                    - text: The chart may push the most frequent task—scanning and replying to messages—below the fold.
+                  - button "Build this" [ref=f9e97] [cursor=pointer]
+              - generic:
+                - generic:
+                  - paragraph: The full read · Insights First, Inbox Below
+                  - button "Flip the card":
+                    - generic: Front
+                - generic:
+                  - paragraph:
+                    - generic: First viewport
+                    - text: The dashboard opens with view totals, a wide 7-day trend chart, and section counts; the searchable unread/all inbox follows as a full-width table.
+                  - paragraph:
+                    - generic: Risk
+                    - text: The chart may push the most frequent task—scanning and replying to messages—below the fold.
+                  - button "Build this"
+          - article [ref=f9e98]:
+            - generic [ref=f9e99]:
+              - generic [ref=f9e100]:
+                - generic [ref=f9e101]:
+                  - generic [ref=f9e102]: sketching…
+                  - paragraph [ref=f9e105]: sketch
+                  - generic [ref=f9e106]:
+                    - button "Expand the image" [ref=f9e107] [cursor=pointer]
+                    - button "Flip the card" [ref=f9e110] [cursor=pointer]:
+                      - generic [ref=f9e114]: Details
+                - generic [ref=f9e115]:
+                  - heading "Message Workbench" [level=2] [ref=f9e116]
+                  - paragraph [ref=f9e117]: Use a familiar list-and-detail layout to scan and reply without opening a separate page.
+                  - generic [ref=f9e118]:
+                    - generic [ref=f9e119]:
+                      - generic "#151a22" [ref=f9e120]
+                      - generic "#f0f3ed" [ref=f9e121]
+                      - generic "#b8ec52" [ref=f9e122]
+                      - generic "#66717d" [ref=f9e123]
+                    - generic [ref=f9e124]: release-note index labels
+                    - generic [ref=f9e125]: compact grotesk type
+                    - generic [ref=f9e126]: crisp record rows
+                  - paragraph [ref=f9e127]:
+                    - generic [ref=f9e128]: Risk
+                    - text: Three simultaneous regions can crowd message content and analytics on narrow viewports.
+                  - button "Build this" [ref=f9e129] [cursor=pointer]
+              - generic:
+                - generic:
+                  - paragraph: The full read · Message Workbench
+                  - button "Flip the card":
+                    - generic: Front
+                - generic:
+                  - paragraph:
+                    - generic: First viewport
+                    - text: A standard message list sits beside a selected-message detail and reply action; compact visitor totals and a section-view strip sit above the workbench.
+                  - paragraph:
+                    - generic: Risk
+                    - text: Three simultaneous regions can crowd message content and analytics on narrow viewports.
+                  - button "Build this"
+        - button "Previous card" [disabled] [ref=f9e130]
+        - button "Next card" [ref=f9e133] [cursor=pointer]
+  - contentinfo [ref=f9e136]:
+    - 'textbox "Optional steer: what should be different or kept?" [ref=f9e137]'
+    - button "← Safer hand" [ref=f9e138] [cursor=pointer]
+    - button "Re-roll" [ref=f9e140] [cursor=pointer]
+    - button "Bolder hand →" [ref=f9e149] [cursor=pointer]

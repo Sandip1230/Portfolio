@@ -5,6 +5,7 @@ require('dotenv').config();
 
 const contactRoute = require('./routes/contact');
 const projectsRoute = require('./routes/projects');
+const analyticsRoute = require('./routes/analytics');
 
 const app = express();
 
@@ -30,6 +31,7 @@ mongoose.connect(process.env.MONGO_URI)
 
 app.use('/api/contact', contactRoute);
 app.use('/api/projects', projectsRoute);
+app.use('/api/analytics', analyticsRoute);
 
 const PORT = process.env.PORT || 5000;
 app.listen(PORT, () => console.log(`Server running on port ${PORT}`));

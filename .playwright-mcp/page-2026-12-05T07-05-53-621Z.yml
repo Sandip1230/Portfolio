@@ -1,0 +1,5 @@
+- generic [ref=f8e6]:
+  - generic [ref=f8e7]: 🔒
+  - heading "Admin Login" [level=2] [ref=f8e8]
+  - textbox "Admin key" [ref=f8e9]
+  - button "Enter Dashboard" [ref=f8e10] [cursor=pointer]
