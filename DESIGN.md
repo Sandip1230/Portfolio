@@ -45,8 +45,8 @@ spacing:
   md: "16px"
   lg: "24px"
   xl: "32px"
-  section: "92px"
-  section-mobile: "64px"
+  section: "56px"
+  section-mobile: "40px"
 components:
   button-primary:
     backgroundColor: "{colors.accent}"

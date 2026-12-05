@@ -9,16 +9,32 @@ const TABS = [
   { id: 'contact', label: 'Contact' },
 ];
 
+function handleSameSectionClick(event, id) {
+  const hasModifier = event.metaKey || event.ctrlKey || event.shiftKey || event.altKey;
+  if (event.button !== 0 || hasModifier || window.location.hash !== `#${id}`) return;
+
+  const section = document.getElementById(id);
+  if (!section) return;
+
+  event.preventDefault();
+  section.scrollIntoView({
+    behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
+    block: 'start',
+  });
+}
+
 export default function Navbar() {
   const [active, setActive] = useState('hero');
 
   useEffect(() => {
     const onScroll = () => {
       const line = window.innerHeight * 0.3;
-      const current = [...TABS].reverse().find(tab => {
+      const current = TABS.map(tab => {
         const section = document.getElementById(tab.id);
-        return section && section.getBoundingClientRect().top <= line;
-      });
+        return section ? { id: tab.id, top: section.getBoundingClientRect().top } : null;
+      })
+        .filter(tab => tab && tab.top <= line)
+        .sort((a, b) => b.top - a.top)[0];
       if (current) setActive(current.id);
     };
     onScroll();
@@ -35,7 +51,12 @@ export default function Navbar() {
         <ul className="nav-tabs">
           {TABS.map(tab => (
             <li key={tab.id}>
-              <a href={`#${tab.id}`} className={tab.id === active ? 'active' : ''} aria-current={tab.id === active ? 'location' : undefined}>
+              <a
+                href={`#${tab.id}`}
+                onClick={event => handleSameSectionClick(event, tab.id)}
+                className={tab.id === active ? 'active' : ''}
+                aria-current={tab.id === active ? 'location' : undefined}
+              >
                 {tab.label}
               </a>
             </li>

@@ -1,6 +1,6 @@
 import { useState, useEffect, useCallback } from 'react';
 import { FaGithub, FaLinkedinIn } from 'react-icons/fa6';
-import { FiArrowDown, FiArrowUpRight, FiDownload, FiMail } from 'react-icons/fi';
+import { FiArrowDown, FiArrowUpRight, FiAward, FiBookOpen, FiDownload, FiFileText, FiGlobe, FiMail } from 'react-icons/fi';
 import Preloader from './components/Preloader';
 import Toast from './components/Toast';
 import BackToTop from './components/BackToTop';
@@ -32,15 +32,49 @@ const HOBBIES = ['Programming', 'Gaming', 'Web Development', 'Technology'];
 const STATS = [
   { num: '6+', label: 'Projects Built' },
   { num: '2', label: 'Hackathons' },
-  { num: 'AIR 38', label: 'National Rank' },
+  { num: '1', label: 'Patent application published' },
   { num: '1', label: 'Certification' },
 ];
 
 const ACHIEVEMENTS = [
-  { badge: '🏆', title: 'Quantumard National Hackathon', date: 'March 2026', desc: 'Team Lead (PENTABOTs) — AIR Rank 38, Phase 2 Build Round.' },
-  { badge: '🛰️', title: 'Bharatiya Antariksh Hackathon', date: 'July 2026', desc: 'Participant — built VayuSetu, an AI-powered satellite-based air quality intelligence platform.' },
-  { badge: '📜', title: 'NPTEL Certification — Programming in Java', date: 'April 2026', desc: 'Completed certification in Java programming fundamentals.' },
-  { badge: '💼', title: 'Engineering Intern, Axlero Solutions', date: 'Aug 2026 — Present', desc: 'Presentation scripts, review documentation, and milestone coordination.' },
+  {
+    icon: FiFileText,
+    title: 'Published Patent Application',
+    date: '10 Apr 2026',
+    desc: 'Named inventor on JIS College of Engineering application 202631042826 A, published in the Indian Patent Office Journal.',
+    link: 'https://drive.google.com/file/d/1ELgxnbjsgKwSLhV9S1tbEylqSqRhmxnJ/view',
+    linkLabel: 'View publication',
+  },
+  {
+    icon: FiAward,
+    title: 'Quantumard National Hackathon 2026',
+    date: '2026',
+    desc: 'Phase 2 prototype-round participant with team PENTABOTs (Team ID QNH023).',
+    link: 'https://drive.google.com/file/d/1BPdkNlchOwfNMkPBoQSfJ4lwf4aaBpjv/view',
+    linkLabel: 'View certificate',
+  },
+  {
+    icon: FiBookOpen,
+    title: 'NPTEL Elite — Programming in Java',
+    date: 'Jan–Apr 2026',
+    desc: 'Earned the Elite certificate with a consolidated score of 77%.',
+    link: 'https://drive.google.com/file/d/1f9VgNzl5SG8NQlL5ZgY5O--HCTsSigcF/view',
+    linkLabel: 'View certificate',
+  },
+  {
+    icon: FiGlobe,
+    title: 'Bharatiya Antariksh Hackathon',
+    date: 'July 2026',
+    desc: 'Participant — built VayuSetu, an AI-powered satellite-based air quality intelligence platform.',
+  },
+];
+
+const EXTRACURRICULARS = [
+  'NSS Republic Day',
+  'Technical Quiz',
+  'CSE Seminar',
+  'Poster Making',
+  'Annual Sports Meet',
 ];
 
 const EXPERIENCE = [
@@ -235,9 +269,27 @@ export default function App() {
               <article className="record-row" key={a.title}>
                 <span className="record-label">RECORD {String(index + 1).padStart(2, '0')}</span>
                 <time>{a.date}</time>
-                <div><h3><span className="achievement-badge" aria-hidden="true">{a.badge}</span>{a.title}</h3><p>{a.desc}</p></div>
+                <div>
+                  <h3><span className="achievement-badge"><a.icon aria-hidden="true" /></span>{a.title}</h3>
+                  <p>{a.desc}</p>
+                  {a.link && (
+                    <a className="achievement-link" href={a.link} target="_blank" rel="noreferrer">
+                      {a.linkLabel} <FiArrowUpRight aria-hidden="true" />
+                    </a>
+                  )}
+                </div>
               </article>
             ))}
+          </div>
+        </section>
+
+        <section className="section" id="activities" data-analytics-section="activities">
+          <div className="section-heading">
+            <h2>Extra-curricular activities</h2>
+            <span className="record-label">SELECTED ACTIVITIES</span>
+          </div>
+          <div className="activity-list">
+            {EXTRACURRICULARS.map(activity => <span className="pill" key={activity}>{activity}</span>)}
           </div>
         </section>
 
