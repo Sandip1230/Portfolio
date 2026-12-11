@@ -30,9 +30,9 @@ const FALLBACK_PROJECTS = [
 const HOBBIES = ['Programming', 'Gaming', 'Web Development', 'Technology'];
 
 const STATS = [
-  { num: '6+', label: 'Projects Built' },
-  { num: '2', label: 'Hackathons' },
-  { num: '1', label: 'Patent application published' },
+  { num: '10+', label: 'Projects Built' },
+  { num: '5', label: 'Hackathons' },
+  { num: '2', label: 'Patent application published' },
   { num: '1', label: 'Certification' },
 ];
 
